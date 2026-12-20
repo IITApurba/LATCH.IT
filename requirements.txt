@@ -1,0 +1,20 @@
+# Latch is a Node.js project: there is nothing to `pip install`.
+# This file lists what a machine needs; run ./setup.sh to install it.
+# Exact package versions are pinned in each package-lock.json.
+#
+# Required
+#   node >= 20
+#   npm  >= 9
+#   git
+#
+# Optional
+#   gh      - `latch login`
+#   ngrok   - rooms across machines
+#   docker  - container build (Dockerfile)
+#   rust    - desktop app (desktop/, Tauri 2)
+#
+# npm packages
+#   root + mission-control/  -> package.json
+#   frontend/                -> frontend/package.json
+#   serverboard/             -> serverboard/package.json
+#   proxy/                   -> proxy/package.json
