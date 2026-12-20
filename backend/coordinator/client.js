@@ -1,0 +1,33 @@
+const {
+  CoordinatorClient,
+  claimFile,
+  releaseFile,
+  heartbeat,
+  getStatus,
+  notifyPatch,
+  readPort,
+  apiPort,
+  readState,
+  readLease,
+  readLeases,
+  saveLease,
+  removeLease,
+  persistClaimLeases,
+} = require("./client/CoordinatorClient");
+
+module.exports = {
+  CoordinatorClient,
+  claimFile,
+  releaseFile,
+  heartbeat,
+  getStatus,
+  notifyPatch,
+  readPort,
+  apiPort,
+  readState,
+  readLease,
+  readLeases,
+  saveLease,
+  removeLease,
+  persistClaimLeases,
+};
