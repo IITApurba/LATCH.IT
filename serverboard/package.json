@@ -1,0 +1,18 @@
+{
+  "name": "serverboard",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.120.0",
+    "@paypal/paypal-server-sdk": "^2.5.0",
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "inngest": "^4.24.0",
+    "ws": "^8.22.0"
+  }
+}
