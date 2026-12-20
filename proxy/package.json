@@ -1,0 +1,12 @@
+{
+  "name": "latch-proxy",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/inject-env.js",
+    "deploy": "node scripts/inject-env.js && wrangler deploy --keep-vars",
+    "dev": "wrangler dev"
+  },
+  "devDependencies": {
+    "wrangler": "^3.88.0"
+  }
+}
