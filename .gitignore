@@ -1,0 +1,33 @@
+# Dependencies and build output
+node_modules/
+.next/
+out/
+dist/
+coverage/
+target/
+.wrangler/
+*.tsbuildinfo
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+.dev.vars
+
+# Latch runtime state and per-machine agent configs (written by `latch add` / `latch init`)
+.latch/
+.relay/
+.claude/
+.codex/
+.cursor/
+.agents/
+
+# Packaged releases
+*.tgz
+*.tar.gz
+*.zip
+
+# OS and logs
+.DS_Store
+*.log
+Pasted *.png
