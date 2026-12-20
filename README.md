@@ -12,9 +12,14 @@
 </p>
 
 <p align="center">
+  <a href="https://www.latch-it.tech/"><strong>🌐 latch-it.tech</strong></a>
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/version-2.4-emerald?style=flat-square" alt="Version 2.4" />
   <img src="https://img.shields.io/badge/agents-Claude%20%7C%20Cursor%20%7C%20Antigravity%20%7C%20Copilot-blue?style=flat-square" alt="Supported Agents" />
   <img src="https://img.shields.io/badge/license-MIT-green?style=flat-square" alt="License MIT" />
+  <a href="https://www.latch-it.tech/"><img src="https://img.shields.io/badge/website-latch--it.tech-black?style=flat-square" alt="Website" /></a>
 </p>
 
 ---
